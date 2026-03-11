@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EncryptionTool", "EncryptionTool.csproj", "{63FE1FCE-8246-43F8-A698-EA16FE6990CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary", "ClassLibrary\ClassLibrary.csproj", "{ADCF4307-DE91-4633-AC8F-997718DFDB58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63FE1FCE-8246-43F8-A698-EA16FE6990CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63FE1FCE-8246-43F8-A698-EA16FE6990CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63FE1FCE-8246-43F8-A698-EA16FE6990CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63FE1FCE-8246-43F8-A698-EA16FE6990CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADCF4307-DE91-4633-AC8F-997718DFDB58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADCF4307-DE91-4633-AC8F-997718DFDB58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADCF4307-DE91-4633-AC8F-997718DFDB58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADCF4307-DE91-4633-AC8F-997718DFDB58}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C79343C9-6927-4DA7-84A7-FEFCD491D65F}
+	EndGlobalSection
+EndGlobal
